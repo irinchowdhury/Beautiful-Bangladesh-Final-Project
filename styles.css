@@ -1,0 +1,37 @@
+body{
+    background-color:ivory;
+    color: black
+}
+
+
+table, th, td {
+    margin-top: 20px;
+    border: 2px solid black;
+}
+
+div {
+    display: flex;
+    gap: 10px;
+}
+
+.About{
+    color: blue;
+}
+
+#Bangladesh{
+    text-align: center;
+}
+
+a:hover {
+    color: green;
+}
+
+img:hover {
+    transform: scale(1.2);
+}
+
+@media (max-width:1024px) {
+    img {
+        width:100%
+    }
+}
